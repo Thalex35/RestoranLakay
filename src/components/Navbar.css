@@ -1,0 +1,39 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid var(--color-bg);
+  padding: 20px;
+  background-color: var(--color-bg);
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8em;
+}
+
+.logo a {
+  text-decoration: none;
+  color: white;
+}
+
+.logo span {
+  color: var(--color-accent);
+}
+
+.Link a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+
+.Link {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.Btn_rsv {
+  border: 1px solid var(--color-border);
+  padding: 15px 25px;
+  background-color: var(--color-accent);
+  border-radius: 6px;
+}

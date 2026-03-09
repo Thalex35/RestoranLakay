@@ -1,0 +1,14 @@
+:root {
+  --color-bg: #0d0a07;
+  --color-surface: #1a1410;
+  --color-surface-2: #241d17;
+  --color-accent: #e8a045;
+  --color-accent-light: ##f5c27a;
+  --color-text: #f0e6d3;
+  --color-text-muted: #9a8a78;
+  --color-border: #2e2520;
+}
+
+body {
+  margin: 0;
+}
